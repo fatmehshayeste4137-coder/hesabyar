@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>حساب‌یار | Hesabyar</title>
+<meta name="claude:search" content="حساب‌یار برنامک فارسی مدیریت کانال‌های ایتا با تم نارنجی. ثبت کانال‌ها، آمار رشد و بازدید با نمودار و فیلتر ۷، ۳۰ و ۹۰ روز، مدیریت تبلیغات، درآمد، اعلان‌ها و تنظیمات. داده‌ها روی دستگاه ذخیره می‌شوند.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pr:#E37600;--pd:#C45F00;--bg:#FAFAFA;--cd:#fff;--tx:#212121;--mu:#757575;--ok:#2E7D32;--bad:#D32F2F;--bd:#eee7df;--fr:#FFF4E6;--sh:0 2px 12px rgba(60,40,10,.07);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;font-size:15px}
+#main{padding:0 14px calc(90px + env(safe-area-inset-bottom,0px));max-width:760px;margin-inline:auto;animation:fi .25s}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.top{display:flex;align-items:center;gap:10px;padding:14px 0 10px}
+.av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#F59A2E,var(--pr));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:none}
+.top .t{flex:1;min-width:0}.top b{display:block;font-size:16px}.top span{font-size:12px;color:var(--mu)}
+.ib{position:relative;width:40px;height:40px;border-radius:12px;background:var(--cd);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none;padding:0}
+.ib svg{width:20px;height:20px}.ib i{position:absolute;top:-4px;left:-4px;background:var(--bad);color:#fff;font-size:10px;font-style:normal;border-radius:10px;padding:1px 5px}
+svg{stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h1{font-size:20px;margin:6px 0 12px}h2{font-size:15px;margin:0 0 10px;font-weight:700}
+.mu{color:var(--mu);font-size:13px}
+.c{background:var(--cd);border:1px solid var(--bd);border-radius:18px;padding:14px;margin-bottom:12px;box-shadow:var(--sh)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+@media(min-width:700px){.g3{grid-template-columns:repeat(3,1fr)}}
+.k{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:12px;box-shadow:var(--sh)}
+.k span{font-size:12px;color:var(--mu);display:block}.k b{display:block;font-size:19px;margin-top:4px}
+.k.hl{background:linear-gradient(135deg,#F59A2E,var(--pr));color:#fff;border:0}.k.hl span{color:#fff;opacity:.9}
+input,select,button{font-family:inherit;font-size:15px}
+input,select{width:100%;padding:11px;border:1px solid #e5dccf;border-radius:12px;background:#fff;color:var(--tx);margin-bottom:8px}
+input:focus,select:focus{outline:2px solid #F5A94E;border-color:transparent}
+label{display:block;font-size:12px;color:var(--mu);margin:0 2px 3px}
+button.p{border:0;border-radius:12px;padding:12px 14px;background:linear-gradient(135deg,#F59A2E,var(--pr));color:#fff;font-weight:700;cursor:pointer;width:100%}
+button.s{border:1px solid var(--bd);border-radius:12px;padding:11px 14px;background:var(--fr);color:var(--pd);font-weight:700;cursor:pointer;width:100%}
+button.d{border:1px solid #f3c9c9;border-radius:12px;padding:11px 14px;background:#fff;color:var(--bad);font-weight:700;cursor:pointer;width:100%}
+.r{display:flex;gap:8px}.r>*{flex:1}
+.it{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 0;border-bottom:1px solid var(--bd);font-size:14px}.it:last-child{border:0}
+.lk{cursor:pointer}
+.bg{display:inline-block;font-size:11px;padding:2px 9px;border-radius:12px;background:var(--fr);color:var(--pd);font-weight:700}
+.bg.ok{background:#E8F5E9;color:var(--ok)}.bg.bad{background:#FDECEA;color:var(--bad)}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+.pb{height:9px;background:#f1e7da;border-radius:6px;overflow:hidden;margin:8px 0 4px}.pb i{display:block;height:100%;background:linear-gradient(90deg,#F59A2E,var(--pr));border-radius:6px}
+.tg{display:flex;gap:6px;margin-bottom:12px}.tg button{flex:1;border:1px solid var(--bd);background:var(--cd);color:var(--mu);border-radius:12px;padding:9px;font-weight:700;cursor:pointer}.tg button.on{background:var(--pr);color:#fff;border-color:var(--pr)}
+svg.ch{width:100%;height:150px}
+.em{text-align:center;padding:24px 12px;color:var(--mu)}.em .ic{font-size:42px;margin-bottom:6px}
+.nv,.sdn{background:var(--cd);display:flex}
+.nv{position:fixed;bottom:0;left:0;right:0;border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+.nv button,.sdn button{flex:1;background:none;border:0;color:var(--mu);font-family:inherit;font-size:11px;font-weight:500;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 2px 8px;cursor:pointer}
+.nv button.on,.sdn button.on{color:var(--pr);font-weight:700}.nv svg,.sdn svg{width:22px;height:22px}
+.sdn{display:none}.sk{display:block}@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}.k,.c,.hero2{animation:pop .5s both}.g2>:nth-child(2),.g3>:nth-child(2){animation-delay:.07s}.g2>:nth-child(3),.g3>:nth-child(3){animation-delay:.14s}.g2>:nth-child(4){animation-delay:.21s}.ring{display:flex;align-items:center;gap:14px}.demo{background:#FFF4E6;border:1px dashed var(--pr);border-radius:14px;padding:10px 12px;margin-bottom:12px;font-size:13px;color:var(--pd);display:flex;justify-content:space-between;align-items:center;gap:8px}.demo button{border:0;background:var(--pr);color:#fff;border-radius:10px;padding:6px 12px;font-family:inherit;cursor:pointer;flex:none}.ins{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--bd);font-size:14px;line-height:1.9}.ins:last-child{border:0}.ins i{font-style:normal;font-size:20px}.sr{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--bd)}.sr:last-child{border:0}.si2{width:36px;height:36px;border-radius:12px;background:var(--fr);color:var(--pd);display:flex;align-items:center;justify-content:center;flex:none}.sr .tx{flex:1;min-width:0}.sr .tx b{display:block;font-size:14px}.sr .tx span{font-size:12px;color:var(--mu)}.sw{position:relative;width:46px;height:27px;flex:none;display:block}.sw input{display:none}.sw s{position:absolute;inset:0;background:#d8cfc4;border-radius:20px;transition:.2s}.sw s:before{content:'';position:absolute;top:3px;right:3px;width:21px;height:21px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.25)}.sw input:checked+s{background:var(--pr)}.sw input:checked+s:before{right:22px}.ss{width:auto;margin:0;padding:8px 10px;font-size:13px}button.sm{width:auto!important;padding:7px 12px;font-size:13px;flex:none}.cl{display:flex;gap:6px;flex:none}:root[data-theme="dark"]{--bg:#15110d;--cd:#201a14;--tx:#f3ece4;--mu:#a99a8a;--bd:#342c23;--fr:#2d2318;--sh:none;color-scheme:dark}[data-theme="dark"] input,[data-theme="dark"] select,[data-theme="dark"] textarea{background:var(--bg);border-color:var(--bd);color:var(--tx)}[data-theme="dark"] .pb{background:#34291d}[data-theme="dark"] .demo{background:#2d2318}[data-theme="dark"] button.d{background:var(--cd);border-color:#5a2a2a}[data-theme="dark"] .bg.ok{background:#1d3a22}[data-theme="dark"] .bg.bad{background:#3d1f1d}[data-theme="dark"] .sw s{background:#4a3f33}.si{width:36px;height:36px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:10px}.si svg{stroke:#fff}.hero2{display:flex;justify-content:space-between;align-items:flex-end;background:linear-gradient(135deg,#F59A2E,var(--pr));color:#fff;border-radius:20px;padding:16px;margin-bottom:12px;box-shadow:0 8px 22px rgba(227,118,0,.28)}.hero2 b{display:block;font-size:30px;font-weight:800;line-height:1.3}.hero2 span{font-size:12px;opacity:.9}.hb2{text-align:left;background:rgba(255,255,255,.2);border-radius:14px;padding:8px 12px}.hb2 b{font-size:16px}
+.brand{display:flex;align-items:center;gap:10px;padding:6px 10px 18px;font-weight:800;font-size:18px}
+.lg{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,#F59A2E,var(--pr));display:flex;align-items:center;justify-content:center;flex:none}
+@media(min-width:900px){.nv{display:none}.sdn{display:flex;flex-direction:column;position:fixed;top:0;bottom:0;right:0;width:220px;border-left:1px solid var(--bd);padding:18px 12px;z-index:5}.sdn button{flex:none;flex-direction:row;font-size:14px;gap:10px;padding:12px;border-radius:12px;margin-bottom:4px}.sdn button.on{background:var(--fr)}#main{margin-right:240px;margin-left:auto;max-width:820px;padding-bottom:30px}}
+#sh{display:none;position:fixed;inset:0;z-index:20}.bk{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.sd{position:absolute;bottom:0;left:0;right:0;max-width:560px;margin:auto;background:var(--cd);border-radius:22px 22px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px));max-height:88%;overflow:auto;animation:up .25s}
+@media(min-width:900px){.sd{bottom:auto;top:50%;transform:translateY(-50%);border-radius:22px;animation:none}}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+#tt{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);background:#212121;color:#fff;padding:9px 18px;border-radius:20px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;z-index:30}#tt.s{opacity:1}#tt.e{background:var(--bad)}
+.wl{text-align:center;padding:26px 0 14px}.wl .lg{width:64px;height:64px;border-radius:20px;margin:0 auto 12px;box-shadow:0 8px 20px rgba(227,118,0,.35)}.wl h1{margin:4px 0}
+</style>
+</head>
+<body>
+<div id="tt"></div><div id="sh"></div>
+<div class="sdn" id="sdn"></div>
+<div id="main"></div>
+<div class="nv" id="nv"></div>
+<script>
+var S={u:null,ch:[],ad:[],nt:[]},pg='home',rg=30,sc='';
+var ST=['برنامه‌ریزی‌شده','فعال','تکمیل‌شده','لغوشده'];
+function $(i){return document.getElementById(i)}
+function fa(n){return Number(Math.round(n)).toLocaleString(S.set&&S.set.dg==='en'?'en-US':'fa-IR')}
+function fm(n){return fa(n)+' تومان'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function num(v){v=String(v).replace(/[۰-۹]/g,function(c){return c.charCodeAt(0)-1776}).replace(/[٠-٩]/g,function(c){return c.charCodeAt(0)-1632}).replace(/[,٬،\s]/g,'');return v===''?NaN:Number(v)}
+function sv(){try{localStorage.setItem('hy2',JSON.stringify(S))}catch(x){}}
+try{var z=JSON.parse(localStorage.getItem('hy2'));if(z&&z.ch)S=z}catch(x){}
+function toast(m,e){var t=$('tt');t.textContent=m;t.className='s'+(e?' e':'');setTimeout(function(){t.className=''},2000)}
+function iso(d){return d.toISOString().slice(0,10)}
+function today(){return iso(new Date())}
+function ago(n){return iso(new Date(Date.now()-n*864e5))}
+function dfa(d){try{return new Date(d+'T12:00:00').toLocaleDateString(DL())}catch(x){return d}}
+function uid(){return Math.random().toString(36).slice(2,9)}
+function nt(t){var k=t.indexOf('گزارش رشد')>-1?'nRg':t.indexOf('تبلیغ')>-1?'nAd':'nSy';if(!gs(k,true))return;S.nt.unshift({t:t,d:Date.now(),r:0});S.nt=S.nt.slice(0,50)}
+function CH(id){return S.ch.filter(function(c){return c.id===id})[0]}
+function nh(h){h=String(h).trim().replace(/^https?:\/\/(www\.)?(eitaa\.com|t\.me)\//i,'').replace(/^@/,'').replace(/\/.*$/,'');return h?'@'+h:''}
+function sts(c){return c.st.slice().sort(function(a,b){return a.d<b.d?-1:1})}
+function lastS(c){var s=sts(c);return s[s.length-1]}
+function at(c,d){var r=null;sts(c).forEach(function(s){if(s.d<=d)r=s});return r}
+function gr(c,n){var l=lastS(c);if(!l)return null;var p=at(c,iso(new Date(new Date(l.d+'T12:00:00').getTime()-n*864e5)));return p&&p!==l?l.m-p.m:null}
+function gToday(c){var t=sts(c).filter(function(s){return s.d===today()})[0];if(!t)return 0;var p=null;sts(c).forEach(function(s){if(s.d<t.d)p=s});return p?t.m-p.m:0}
+function vToday(c){var t=c.st.filter(function(s){return s.d===today()})[0];return t?t.v:0}
+function tot(){var o={ch:S.ch.length,m:0,v:0,vt:0,gt:0};S.ch.forEach(function(c){var l=lastS(c);if(l)o.m+=l.m;c.st.forEach(function(s){o.v+=s.v});o.vt+=vToday(c);o.gt+=gToday(c)});return o}
+function live(a){return a.s!=='لغوشده'}
+function inc(){var t=today(),w=ago(6),m=t.slice(0,7),o={all:0,day:0,wk:0,mo:0,n:0};S.ad.forEach(function(a){if(!live(a))return;o.all+=a.a;o.n++;if(a.d===t)o.day+=a.a;if(a.d>=w&&a.d<=t)o.wk+=a.a;if(a.d.slice(0,7)===m)o.mo+=a.a});o.avg=o.n?o.all/o.n:0;return o}
+function ic(n){return {sh:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',pa:'<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 000 18c1.5 0 2-1 1.5-2-.5-1.2.3-2.5 1.7-2.5H17a4 4 0 004-4 9 9 0 00-9-9.5zM7.5 11h.01M10 7h.01M15 7h.01"/>',db:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',inf:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/>',lk:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',cl:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',us:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M17 5a3.5 3.5 0 010 7M22 20c0-2.5-1.5-4.5-4-5.5"/>',ey:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',tr:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',home:'<path d="M3 11l9-8 9 8M5 10v10h14V10"/>',ch:'<path d="M3 11v2a1 1 0 001 1h2l5 4V6L6 10H4a1 1 0 00-1 1zM15 9a4 4 0 010 6M18 6a8 8 0 010 12"/>',st:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',ad:'<path d="M20 12l-8 8-9-9V3h8zM7.5 7.5h.01"/>',se:'<circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 00-.1-1.2l2-1.5-2-3.4-2.3 1a7 7 0 00-2-1.2L14 3h-4l-.6 2.7a7 7 0 00-2 1.2l-2.3-1-2 3.4 2 1.5A7 7 0 005 12c0 .4 0 .8.1 1.2l-2 1.5 2 3.4 2.3-1a7 7 0 002 1.2L10 21h4l.6-2.7a7 7 0 002-1.2l2.3 1 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/>',bl:'<path d="M18 8a6 6 0 10-12 0c0 7-3 8-3 8h18s-3-1-3-8M10 21h4"/>',fi:'<circle cx="12" cy="12" r="9"/><path d="M14.5 9c-.5-.8-1.4-1-2.5-1-1.4 0-2.5.7-2.5 1.8s1 1.5 2.5 1.8 2.5.7 2.5 1.8-1 1.8-2.5 1.8c-1.2 0-2.1-.3-2.6-1.1M12 6v2M12 16v2"/>'}[n]||''}
+function svg(n,w){return '<svg viewBox="0 0 24 24" style="width:'+(w||22)+'px;height:'+(w||22)+'px">'+ic(n)+'</svg>'}
+var NAV=[['home','خانه'],['ch','کانال‌ها'],['st','آمار'],['ad','تبلیغات'],['se','تنظیمات']];
+function go(p){pg=p;if(p==='nt')S.nt.forEach(function(n){n.r=1});sv();R();window.scrollTo(0,0)}
+function sheet(h){$('sh').innerHTML='<div class="bk" onclick="cs()"></div><div class="sd">'+h+'</div>';$('sh').style.display='block'}
+function cs(){$('sh').style.display='none'}
+function help(){sheet('<h2>راهنمای حساب‌یار</h2><div class="mu" style="line-height:2">۱) کانال ایتای خود را ثبت کنید.<br>۲) در صفحه‌ی کانال، آمار هر روز (مشترکین و بازدید) را وارد کنید.<br>۳) در بخش آمار، نمودار رشد و مقایسه‌ی بازه‌ها را ببینید.<br>۴) تبلیغات را ثبت کنید تا درآمد خودکار محاسبه شود.<br><br>همه‌ی اطلاعات فقط روی دستگاه شما ذخیره می‌شود و برای کسی ارسال نمی‌شود. از بخش تنظیمات می‌توانید نسخه‌ی پشتیبان بگیرید.</div><button class="p" onclick="cs()" style="margin-top:12px">متوجه شدم</button>')}
+function line(a,fmt){if(a.length<2)return '<div class="mu" style="padding:14px 0">برای نمودار حداقل دو ثبت آمار لازم است.</div>';
+var mn=Math.min.apply(0,a.map(function(x){return x.y})),mx=Math.max.apply(0,a.map(function(x){return x.y}));if(mx===mn){mx=mn+1}
+var P=a.map(function(x,i){return[10+i*(280/(a.length-1)),128-(x.y-mn)/(mx-mn)*100]}),ln=P.map(function(p){return p[0]+','+p[1]}).join(' ');
+return '<svg class="ch" viewBox="0 0 300 150"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E37600" stop-opacity=".3"/><stop offset="1" stop-color="#E37600" stop-opacity="0"/></linearGradient></defs><polygon points="10,138 '+ln+' 290,138" fill="url(#gg)" stroke="none"/><polyline points="'+ln+'" fill="none" stroke="#E37600" stroke-width="3"/>'+P.map(function(p){return '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="3" fill="#fff" stroke="#E37600" stroke-width="2"/>'}).join('')+'</svg><div class="mu" style="display:flex;justify-content:space-between"><span>'+dfa(a[0].l)+' · '+fa(a[0].y)+'</span><span>'+dfa(a[a.length-1].l)+' · '+fa(a[a.length-1].y)+'</span></div>'}
+function bars(a){if(!a.length)return '<div class="mu" style="padding:14px 0">داده‌ای برای نمودار نیست.</div>';var mx=Math.max.apply(0,a.map(function(x){return Math.abs(x.y)}))||1,w=280/a.length;
+return '<svg class="ch" viewBox="0 0 300 150">'+a.map(function(x,i){var h=Math.abs(x.y)/mx*100;return '<rect x="'+(10+i*w+w*.15)+'" y="'+(x.y>=0?128-h:128)+'" width="'+(w*.7)+'" height="'+Math.max(h,1)+'" rx="3" fill="'+(x.y>=0?'#E37600':'#D32F2F')+'"/>'}).join('')+'<line x1="8" x2="292" y1="128" y2="128" stroke="#e5dccf"/></svg><div class="mu" style="display:flex;justify-content:space-between"><span>'+esc(a[0].l)+'</span><span>'+esc(a[a.length-1].l)+'</span></div>'}
+function empty(i,t,b,f){return '<div class="c em"><div class="ic">'+i+'</div>'+t+(b?'<button class="p" onclick="'+f+'" style="margin-top:12px">'+b+'</button>':'')+'</div>'}
+function topbar(){var c=S.ch[0],un=S.nt.filter(function(n){return!n.r}).length;
+return '<div class="top"><div class="av">'+esc((S.u.name||'ح').charAt(0))+'</div><div class="t"><b>سلام، '+esc(S.u.name)+' 👋</b><span>'+(c?esc(c.n):'هنوز کانالی ثبت نشده')+'</span></div><button class="ib" onclick="help()" style="font-weight:800;color:var(--pd)">؟</button><button class="ib" onclick="go(\'nt\')">'+svg('bl',20)+(un?'<i>'+fa(un)+'</i>':'')+'</button><button class="ib" onclick="go(\'se\')">'+svg('se',20)+'</button></div>'}
+/* ---------- onboarding ---------- */
+function welcome(){var t=tot();
+return '<div class="wl"><div class="lg">'+svg('st',32).replace('<svg','<svg style="stroke:#fff"').replace('style="width','data-x="1" style="width')+'</div><h1>حساب‌یار</h1><div class="mu">مدیریت حرفه‌ای کانال‌های ایتا</div></div>'+
+
+'<div class="c"><h2>شروع کار</h2><label>نام شما</label><input id="un" placeholder="مثلاً محمد"><label>نام کانال (اختیاری)</label><input id="uc" placeholder="نام کانال"><label>نام کاربری کانال (اختیاری)</label><input id="uh" placeholder="@mychannel" dir="ltr" style="text-align:right"><button class="p" onclick="start()">ورود به حساب</button><button class="s" onclick="demoGo()" style="margin-top:8px">👀 مشاهده با داده‌ی نمونه</button><div class="mu" style="margin-top:10px">اطلاعات شما فقط روی همین دستگاه نگه‌داری می‌شود.</div></div>'}
+function start(){var n=$('un').value.trim();if(n.length<2){toast('نام خود را وارد کنید',1);return}S.u={name:n};var c=$('uc').value.trim(),h=nh($('uh').value);
+if(c){if(h&&S.ch.some(function(x){return x.h===h})){toast('این کانال قبلاً ثبت شده',1)}else{S.ch.push({id:uid(),n:c,h:h,g:0,s:'فعال',st:[]})}}
+nt('به حساب‌یار خوش آمدید. اولین آمار کانال خود را ثبت کنید.');sv();R()}
+/* ---------- pages ---------- */
+function mkDemo(){if(S.demo)return;S.demo=true;[['کانال نمونه خبری','@sample_news',2400,52],['کانال نمونه آموزشی','@sample_edu',900,24]].forEach(function(x,k){var c={id:uid(),n:x[0],h:x[1],g:0,s:'فعال',st:[],demo:1},m=x[2];for(var i=44;i>=0;i--){m+=Math.round(x[3]*(0.6+0.8*Math.abs(Math.sin(i*1.7+k))));c.st.push({d:ago(i),m:m,v:Math.round(m*(0.22+0.12*Math.abs(Math.sin(i*0.9+k))))})}c.g=Math.ceil((m+700)/500)*500;S.ch.push(c);(k?[['بنر آموزشگاه',700000,5,'تکمیل‌شده'],['معرفی دوره',900000,1,'فعال']]:[['فروشگاه آنلاین',1500000,3,'فعال'],['تبلیغ کتاب',800000,12,'تکمیل‌شده'],['کانال همکار',1200000,25,'تکمیل‌شده'],['برند پوشاک',950000,38,'تکمیل‌شده']]).forEach(function(a){S.ad.push({id:uid(),t:a[0],c:c.id,a:a[1],d:ago(a[2]),s:a[3],demo:1})})})}
+function demoGo(){var n=($('un').value||'').trim();S.u={name:n.length>1?n:'مهمان'};mkDemo();nt('حالت نمایشی فعال شد؛ داده‌های نمونه را هر زمان می‌توانید حذف کنید.');sv();pg='home';R()}
+function exitDemo(){if(!confirm('داده‌های نمونه حذف شوند؟'))return;S.ch=S.ch.filter(function(c){return!c.demo});S.ad=S.ad.filter(function(a){return!a.demo});S.demo=false;S.nt=[];sv();R()}
+function cnt(){document.querySelectorAll('#main .k b,#main .hero2>div>b').forEach(function(e){var t=e.textContent.trim(),n=num(t);if(isNaN(n)||n===0)return;var pl=t.charAt(0)==='+'?'+':'',st=performance.now();(function f(now){var p=Math.min(1,(now-st)/700),v=n*(1-Math.pow(1-p,3));e.textContent=pl+fa(v);if(p<1)requestAnimationFrame(f)})(st)})}
+function perf(c){var s=sts(c);if(s.length<2)return '';var l=s[s.length-1],f=s[0],dd=Math.max(1,(new Date(l.d)-new Date(f.d))/864e5),pd=(l.m-f.m)/dd,I=[],rate=l.m?l.v/l.m:0,g7=gr(c,7),p=c.g?Math.min(100,l.m/c.g*100):null;
+var scr=Math.round(Math.min(40,rate/0.3*40)+(g7==null||!l.m?0:Math.min(35,Math.max(0,g7/l.m*100)/3*35))+(p==null?12:p/100*25));scr=Math.max(0,Math.min(100,scr));
+if(c.g&&l.m<c.g&&pd>0){var e=Math.ceil((c.g-l.m)/pd);I.push(['🎯','با میانگین رشد '+fa(pd)+' مشترک در روز، حدود '+fa(e)+' روز دیگر ('+new Date(Date.now()+e*864e5).toLocaleDateString('fa-IR')+') به هدف '+fa(c.g)+' می‌رسید.'])}else if(c.g&&l.m>=c.g)I.push(['🏆','به هدف '+fa(c.g)+' مشترک رسیده‌اید؛ وقت تعیین هدف بزرگ‌تر است!']);
+var bd=null;for(var i=1;i<s.length;i++){var d=s[i].m-s[i-1].m;if(!bd||d>bd.d)bd={d:d,t:s[i].d}}if(bd&&bd.d>0)I.push(['🚀','بیشترین رشد ثبت‌شده: '+fa(bd.d)+' مشترک در '+dfa(bd.t)+'.']);
+var w1=at(c,today()),w2=at(c,ago(7)),w3=at(c,ago(14));if(w1&&w2&&w3&&w1!==w2&&w2!==w3){var cu=w1.m-w2.m,pv=w2.m-w3.m;if(pv>0){var ch=(cu-pv)/pv*100;I.push([ch>=0?'📈':'📉','رشد ۷ روز اخیر '+fa(Math.abs(ch))+'٪ '+(ch>=0?'بیشتر':'کمتر')+' از هفته‌ی قبل است.'])}}
+if(l.v>0)I.push(['👁','در آخرین ثبت، از هر ۱۰۰ عضو حدود '+fa(rate*100)+' نفر بازدید داشته‌اند.']);
+if(s.length>=14){var W={},N={};s.forEach(function(x){var k=new Date(x.d+'T12:00:00').getDay();W[k]=(W[k]||0)+x.v;N[k]=(N[k]||0)+1});var bw=null;for(var k in W){if(bw===null||W[k]/N[k]>W[bw]/N[bw])bw=k}if(bw!==null)I.push(['📅','بیشترین میانگین بازدید در روزهای '+new Date(2024,0,7+Number(bw)).toLocaleDateString('fa-IR',{weekday:'long'})+' است.'])}
+return '<div class="c"><div class="ring"><div style="position:relative;width:88px;height:88px;flex:none"><svg width="88" height="88" viewBox="0 0 88 88" style="transform:rotate(-90deg)"><circle cx="44" cy="44" r="34" fill="none" stroke="#f1e7da" stroke-width="9"/><circle cx="44" cy="44" r="34" fill="none" stroke="#E37600" stroke-width="9" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="'+(213.6*(1-scr/100))+'"/></svg><b style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px">'+fa(scr)+'</b></div><div><h2 style="margin:0 0 4px">امتیاز عملکرد کانال</h2><div class="mu">بر پایه‌ی نرخ بازدید، رشد هفتگی و پیشرفت هدف</div></div></div></div><div class="c"><h2>💡 تحلیل هوشمند</h2>'+I.map(function(x){return '<div class="ins"><i>'+x[0]+'</i><span>'+x[1]+'</span></div>'}).join('')+'</div>'}
+var LK=false,FL=0,LB=0;
+function gs(k,d){return S.set&&S.set[k]!=null?S.set[k]:d}
+function ps(k,v){S.set=S.set||{};S.set[k]=v;sv();if(k==='theme')applyTheme()}
+function applyTheme(){var t=gs('theme','auto');document.documentElement.setAttribute('data-theme',t==='auto'?(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t)}
+function DL(){return gs('cal','j')==='g'?'fa-IR-u-ca-gregory':'fa-IR'}
+function nd(v){return String(v).replace(/[۰-۹]/g,function(c){return c.charCodeAt(0)-1776}).replace(/[٠-٩]/g,function(c){return c.charCodeAt(0)-1632})}
+function cpy(t,m){function ok(){toast(m)}function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(x){toast('کپی نشد',1)}a.remove()}try{navigator.clipboard.writeText(t).then(ok,fb)}catch(x){fb()}}
+function hp(p){var e=new TextEncoder().encode('hy|'+p);if(window.crypto&&crypto.subtle)return crypto.subtle.digest('SHA-256',e).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')});var h=5381;for(var i=0;i<p.length;i++)h=((h<<5)+h+p.charCodeAt(i))|0;return Promise.resolve('d'+h)}
+function sr(i,t,d,c){return '<div class="sr"><div class="si2">'+svg(i,18)+'</div><div class="tx"><b>'+t+'</b><span>'+d+'</span></div>'+c+'</div>'}
+function tgl(k,d){return '<label class="sw"><input type="checkbox" '+(gs(k,d)?'checked':'')+' onchange="ps(\''+k+'\',this.checked)"><s></s></label>'}
+function sel(k,o,d){return '<select class="ss" onchange="ps(\''+k+'\',this.value);R()">'+o.map(function(x){return '<option value="'+x[0]+'"'+(gs(k,d)===x[0]?' selected':'')+'>'+x[1]+'</option>'}).join('')+'</select>'}
+function saveU2(){var n=$('sn').value.trim(),u=$('su').value.trim().replace(/^@/,'');if(n.length<2){toast('نام معتبر نیست',1);return}if(u&&!/^[A-Za-z0-9_]{3,32}$/.test(u)){toast('نام کاربری: حروف انگلیسی، عدد و _ (حداقل ۳ حرف)',1);return}S.u.name=n;S.u.un=u;sv();toast('ذخیره شد ✅');R()}
+function pinForm(){sheet('<h2>رمز قفل برنامه</h2><label>رمز ۴ رقمی</label><input id="p1" type="tel" maxlength="4" inputmode="numeric" style="text-align:center;letter-spacing:10px"><label>تکرار رمز</label><input id="p2" type="tel" maxlength="4" inputmode="numeric" style="text-align:center;letter-spacing:10px"><button class="p" onclick="setPin()">ذخیره‌ی رمز</button>')}
+function setPin(){var a=nd($('p1').value),b=nd($('p2').value);if(!/^\d{4}$/.test(a)){toast('رمز باید ۴ رقم باشد',1);return}if(a!==b){toast('تکرار رمز یکسان نیست',1);return}hp(a).then(function(h){ps('pin',h);cs();toast('قفل فعال شد 🔒');R()})}
+function rmForm(){sheet('<h2>حذف قفل</h2><label>رمز فعلی</label><input id="p0" type="tel" maxlength="4" inputmode="numeric" style="text-align:center;letter-spacing:10px"><button class="p" onclick="rmPin()">حذف قفل</button>')}
+function rmPin(){hp(nd($('p0').value)).then(function(h){if(h===gs('pin')){ps('pin',null);cs();toast('قفل حذف شد');R()}else toast('رمز اشتباه است',1)})}
+function lockUI(m,nv,sd){nv.style.display='none';sd.style.display='none';m.innerHTML='<div class="wl"><div class="lg" style="font-size:30px">🔒</div><h1>برنامه قفل است</h1><div class="mu">رمز ۴ رقمی را وارد کنید</div></div><div class="c"><input id="lp" type="tel" maxlength="4" inputmode="numeric" autocomplete="off" oninput="chkPin()" style="text-align:center;font-size:26px;letter-spacing:12px"><button class="s" onclick="forgot()">فراموشی رمز</button></div>'}
+function chkPin(){var v=nd($('lp').value);if(v.length<4)return;if(Date.now()<LB){toast('چند لحظه صبر کنید',1);$('lp').value='';return}hp(v).then(function(h){if(h===gs('pin')){LK=false;FL=0;R()}else{FL++;if(FL>=5){LB=Date.now()+30000;FL=0;toast('۳۰ ثانیه قفل شد',1)}else toast('رمز اشتباه است',1);$('lp').value=''}})}
+function forgot(){if(confirm('برای بازیابی باید همه‌ی اطلاعات برنامه حذف شود. ادامه می‌دهید؟')){S={u:null,ch:[],ad:[],nt:[]};sv();LK=false;R()}}
+function remind(){if(!gs('rem',true))return '';var n=S.ch.filter(function(c){return c.s==='فعال'&&!c.st.some(function(s){return s.d===today()})});if(!n.length)return '';return '<div class="demo"><span>⏰ امروز آمار «'+esc(n[0].n)+'»'+(n.length>1?' و '+fa(n.length-1)+' کانال دیگر':'')+' ثبت نشده</span><button onclick="stForm(\''+n[0].id+'\')">ثبت</button></div>'}
+function csv(){var r=['channel,date,subscribers,views'];S.ch.forEach(function(c){sts(c).forEach(function(x){r.push([c.n.replace(/,/g,' '),x.d,x.m,x.v].join(','))})});if(r.length<2){toast('آماری برای خروجی نیست',1);return}cpy(r.join('\n'),'خروجی CSV کپی شد ✅')}
+function impForm(){sheet('<h2>بازیابی از پشتیبان</h2><div class="mu" style="margin-bottom:8px">متن نسخه‌ی پشتیبان را اینجا Paste کنید. اطلاعات فعلی جایگزین می‌شود.</div><textarea id="im" rows="6" style="width:100%;padding:10px;border:1px solid #e5dccf;border-radius:12px;font-family:inherit;margin-bottom:8px;direction:ltr"></textarea><button class="p" onclick="impDo()">بازیابی</button>')}
+function impDo(){try{var o=JSON.parse($('im').value);if(!o||!Array.isArray(o.ch)||!Array.isArray(o.ad))throw 0;if(!confirm('اطلاعات فعلی جایگزین شود؟'))return;o.nt=o.nt||[];o.u=o.u||{name:'کاربر'};S=o;sv();cs();applyTheme();toast('بازیابی شد ✅');R()}catch(x){toast('نسخه‌ی پشتیبان معتبر نیست',1)}}
+function aboutF(){sheet('<div style="text-align:center"><div class="lg" style="margin:0 auto 10px;width:56px;height:56px;border-radius:18px">'+svg('st',28).replace('<svg','<svg style="stroke:#fff"')+'</div><h2 style="font-size:18px">حساب‌یار</h2><div class="mu">نسخه‌ی ۱٫۰ · مدیریت حرفه‌ای کانال‌های ایتا</div></div><div class="mu" style="line-height:2;margin:14px 0">حساب‌یار به ادمین‌ها کمک می‌کند رشد کانال، بازدیدها و درآمد تبلیغات را ثبت، تحلیل و گزارش کنند. تمام اطلاعات فقط روی همین دستگاه ذخیره می‌شود و برای هیچ سروری ارسال نمی‌شود.</div><button class="p" onclick="cs()">بستن</button>')}
+function pSe(){var u=S.u,n=0;S.ch.forEach(function(c){n+=c.st.length});var pin=gs('pin',null);
+var h='<h1>تنظیمات</h1><div class="hero2" style="align-items:center;gap:12px"><div class="av" style="background:rgba(255,255,255,.25);width:54px;height:54px;font-size:22px">'+esc((u.name||'ح').charAt(0))+'</div><div style="flex:1"><b style="font-size:18px">'+esc(u.name)+'</b><span>'+(u.un?'@'+esc(u.un):'حساب محلی روی این دستگاه')+'</span></div><div class="hb2"><span>ثبت آمار</span><b>'+fa(n)+'</b></div></div>';
+h+='<div class="c"><h2>حساب کاربری</h2><label>نام</label><input id="sn" value="'+esc(u.name)+'"><label>نام کاربری (اختیاری)</label><input id="su" dir="ltr" style="text-align:right" placeholder="username" value="'+esc(u.un||'')+'"><button class="p" onclick="saveU2()">ذخیره‌ی تغییرات</button></div>';
+h+='<div class="c"><h2>ظاهر و نمایش</h2>'+sr('pa','پوسته','روشن، تاریک یا هماهنگ با گوشی',sel('theme',[['auto','خودکار'],['light','روشن'],['dark','تاریک']],'auto'))+sr('st','ارقام','نوع نمایش اعداد',sel('dg',[['fa','فارسی'],['en','English']],'fa'))+sr('cl','تقویم','نمایش تاریخ‌ها',sel('cal',[['j','شمسی'],['g','میلادی']],'j'))+'</div>';
+h+='<div class="c"><h2>اعلان‌ها</h2>'+sr('bl','گزارش رشد','اعلان تغییر مشترکین پس از ثبت آمار',tgl('nRg',true))+sr('ad','تبلیغات','اعلان ثبت تبلیغ جدید',tgl('nAd',true))+sr('inf','سیستم','پیام‌های عمومی و تغییر کانال‌ها',tgl('nSy',true))+sr('cl','یادآور ثبت آمار','در خانه، کانال‌های بدون آمار امروز را نشان می‌دهد',tgl('rem',true))+'</div>';
+h+='<div class="c"><h2>امنیت</h2>'+(pin?sr('lk','قفل برنامه','فعال است',' <div class="cl"><button class="s sm" onclick="pinForm()">تغییر</button><button class="d sm" onclick="rmForm()">حذف</button></div>'):sr('lk','قفل برنامه','با رمز ۴ رقمی از اطلاعات محافظت کنید','<button class="s sm" onclick="pinForm()">فعال‌سازی</button>'))+'<div class="mu" style="margin-top:6px">این قفل فقط روی همین دستگاه عمل می‌کند و رمز به‌صورت هش‌شده نگه‌داری می‌شود.</div></div>';
+h+='<div class="c"><h2>داده‌ها</h2>'+sr('db','نسخه‌ی پشتیبان','کپی همه‌ی اطلاعات برای نگه‌داری','<button class="s sm" onclick="bk()">کپی</button>')+sr('db','بازیابی','بازگرداندن از نسخه‌ی پشتیبان','<button class="s sm" onclick="impForm()">بازیابی</button>')+sr('st','خروجی CSV','آمار کانال‌ها برای اکسل','<button class="s sm" onclick="csv()">کپی</button>')+'</div>';
+h+='<div class="c"><h2>درباره</h2>'+sr('inf','درباره‌ی حساب‌یار','نسخه‌ی ۱٫۰','<button class="s sm" onclick="aboutF()">مشاهده</button>')+sr('inf','راهنما','آموزش کوتاه استفاده','<button class="s sm" onclick="help()">مشاهده</button>')+sr('sh','معرفی به دیگران','کپی لینک برنامه','<button class="s sm" onclick="cpy(location.href,\'لینک کپی شد ✅\')">کپی</button>')+'</div>';
+h+='<div class="c"><h2>حساب</h2><button class="s" onclick="out()" style="margin-bottom:8px">خروج از حساب</button><button class="d" onclick="wipe()">حذف همه‌ی اطلاعات</button></div>';return h}
+function sc2(i,c,l,v,x){return '<div class="k sk"><div class="si" style="background:'+c+'">'+svg(i,18)+'</div><span>'+l+'</span><b'+(x||'')+'>'+v+'</b></div>'}
+function pHome(){var t=tot(),i=inc(),act=S.ad.filter(function(a){return a.s==='فعال'}).length,h=topbar()+(S.demo?'<div class="demo"><span>حالت نمایشی: داده‌ها نمونه هستند</span><button onclick="exitDemo()">حذف نمونه</button></div>':'');
+h+='<div class="hero2"><div><span>درآمد تبلیغاتی</span><b>'+fa(i.all)+'</b><span>تومان</span></div><div class="hb2"><span>این ماه</span><b>'+fa(i.mo)+'</b></div></div>';
+h+='<div class="g2">'+sc2('ch','#E37600','کانال‌ها',fa(t.ch))+sc2('us','#2E7D32','مشترکین',fa(t.m))+sc2('ey','#1565C0','بازدید امروز',fa(t.vt))+sc2('tr','#C45F00','رشد امروز',(t.gt>0?'+':'')+fa(t.gt),' class="'+(t.gt>0?'pos':t.gt<0?'neg':'')+'"')+'</div>';
+h+='<div class="g2">'+sc2('ad','#6A1B9A','تبلیغات فعال',fa(act))+sc2('ey','#00838F','مجموع بازدیدها',fa(t.v))+'</div>';
+h+='<div class="c lk" onclick="help()" style="display:flex;align-items:center;gap:12px"><div class="si" style="background:var(--pr);margin:0">؟</div><div><b>راهنمای حساب‌یار</b><div class="mu">آموزش کوتاه شروع کار و ثبت آمار</div></div></div>';
+if(!S.ch.length)return h+empty('📣','اولین کانال خود را ثبت کنید تا آمار و درآمد نمایش داده شود.','+ افزودن کانال','chForm()');
+h+=remind();h+='<div class="c"><h2>دسترسی سریع</h2><div class="r"><button class="s" onclick="stForm()">ثبت آمار</button><button class="s" onclick="adForm()">ثبت تبلیغ</button></div></div>';
+var a=S.ad.slice().sort(function(x,y){return x.d<y.d?1:-1}).slice(0,3);
+h+='<div class="c"><h2>آخرین تبلیغات</h2>'+(a.length?a.map(adRow).join(''):'<span class="mu">هنوز تبلیغی ثبت نشده</span>')+'</div>';return h}
+function pCh(){var h='<h1>کانال‌ها</h1>';if(!S.ch.length)return h+empty('📣','هنوز کانالی ثبت نشده.','+ افزودن کانال','chForm()');
+h+=S.ch.map(function(c){var l=lastS(c),p=c.g&&l?Math.min(100,l.m/c.g*100):0;return '<div class="c lk" onclick="go(\'c:'+c.id+'\')"><div class="it" style="border:0;padding:0"><b>'+esc(c.n)+'</b><span class="bg '+(c.s==='فعال'?'ok':'')+'">'+esc(c.s)+'</span></div><div class="mu" dir="ltr" style="text-align:right">'+esc(c.h)+'</div><div style="margin-top:8px"><b>'+(l?fa(l.m):'—')+'</b> <span class="mu">مشترک</span></div>'+(c.g?'<div class="pb"><i style="width:'+p+'%"></i></div><div class="mu">'+fa(p)+'٪ از هدف '+fa(c.g)+'</div>':'')+'</div>'}).join('');
+return h+'<button class="p" onclick="chForm()">+ افزودن کانال</button>'}
+function pDet(id){var c=CH(id);if(!c){pg='ch';return pCh()}var l=lastS(c),p=c.g&&l?Math.min(100,l.m/c.g*100):0,s=sts(c),v=0;c.st.forEach(function(x){v+=x.v});
+function g(n){var x=gr(c,n);return x==null?'—':(x>0?'+':'')+fa(x)}
+var h='<div class="top"><button class="ib" onclick="go(\'ch\')">→</button><div class="t"><b>'+esc(c.n)+'</b><span dir="ltr">'+esc(c.h)+'</span></div><span class="bg '+(c.s==='فعال'?'ok':'')+'">'+esc(c.s)+'</span></div>';
+h+='<div class="g3"><div class="k hl"><span>مشترکین</span><b>'+(l?fa(l.m):'—')+'</b></div><div class="k"><span>بازدید</span><b>'+fa(v)+'</b></div><div class="k"><span>رشد روزانه</span><b>'+g(1)+'</b></div><div class="k"><span>رشد هفتگی</span><b>'+g(7)+'</b></div><div class="k"><span>رشد ماهانه</span><b>'+g(30)+'</b></div><div class="k"><span>پیشرفت هدف</span><b>'+(c.g?fa(p)+'٪':'—')+'</b></div></div>';
+if(c.g)h+='<div class="c"><h2>🎯 هدف: '+fa(c.g)+' مشترک</h2><div class="pb"><i style="width:'+p+'%"></i></div></div>';
+h+=perf(c);h+='<div class="c"><h2>نمودار رشد</h2>'+line(s.map(function(x){return{l:x.d,y:x.m}}))+'</div><button class="p" onclick="stForm(\''+c.id+'\')" style="margin-bottom:12px">+ ثبت آمار</button>';
+h+='<div class="c"><h2>تاریخچه‌ی آمار</h2>'+(s.length?s.slice().reverse().slice(0,15).map(function(x){return '<div class="it"><span>'+dfa(x.d)+'</span><span>'+fa(x.m)+' مشترک · '+fa(x.v)+' بازدید <b class="neg lk" onclick="delSt(\''+c.id+'\',\''+x.d+'\')" style="margin-right:8px">✕</b></span></div>'}).join(''):'<span class="mu">آماری ثبت نشده</span>')+'</div>';
+return h+'<div class="r"><button class="s" onclick="chForm(\''+c.id+'\')">ویرایش</button><button class="d" onclick="delCh(\''+c.id+'\')">حذف کانال</button></div>'}
+function pSt(){var h='<h1>آمار و تحلیل</h1>';if(!S.ch.length)return h+empty('📊','برای دیدن آمار ابتدا یک کانال ثبت کنید.','+ افزودن کانال','chForm()');
+if(!CH(sc))sc=S.ch[0].id;var c=CH(sc),from=ago(rg),s=sts(c).filter(function(x){return x.d>=from});
+h+='<select onchange="sc=this.value;R()">'+S.ch.map(function(x){return '<option value="'+x.id+'"'+(x.id===sc?' selected':'')+'>'+esc(x.n)+'</option>'}).join('')+'</select>';
+h+='<div class="tg">'+[7,30,90].map(function(n){return '<button class="'+(rg===n?'on':'')+'" onclick="rg='+n+';R()">'+fa(n)+' روز</button>'}).join('')+'</div>';
+var now=at(c,today()),a=at(c,ago(rg)),b=at(c,ago(2*rg)),cur=now&&a&&now!==a?now.m-a.m:null,prv=a&&b&&a!==b?a.m-b.m:null,vv=0;s.forEach(function(x){vv+=x.v});
+h+='<div class="g3"><div class="k"><span>رشد این بازه</span><b class="'+(cur>0?'pos':cur<0?'neg':'')+'">'+(cur==null?'—':(cur>0?'+':'')+fa(cur))+'</b></div><div class="k"><span>رشد بازه‌ی قبل</span><b>'+(prv==null?'—':(prv>0?'+':'')+fa(prv))+'</b></div><div class="k"><span>بازدید این بازه</span><b>'+fa(vv)+'</b></div></div>';
+if(!s.length)return h+empty('🗓','در این بازه آماری ثبت نشده.','ثبت آمار','stForm(\''+c.id+'\')');
+var d=[];for(var i=1;i<s.length;i++)d.push({l:dfa(s[i].d),y:s[i].m-s[i-1].m});
+h+='<div class="c"><h2>رشد مشترکین</h2>'+line(s.map(function(x){return{l:x.d,y:x.m}}))+'</div><div class="c"><h2>بازدیدها</h2>'+line(s.map(function(x){return{l:x.d,y:x.v}}))+'</div><div class="c"><h2>تغییر بین ثبت‌های متوالی (رشد)</h2>'+bars(d)+'</div>';
+var f=s[0],l=s[s.length-1];h+='<div class="c"><h2>خلاصه‌ی عملکرد</h2><div class="mu" style="line-height:2">از '+dfa(f.d)+' تا '+dfa(l.d)+': مشترکین از '+fa(f.m)+' به '+fa(l.m)+' رسیده (' +(l.m-f.m>0?'+':'')+fa(l.m-f.m)+') و مجموع بازدید '+fa(vv)+' بوده است.</div></div>';return h}
+function adRow(a){var c=CH(a.c);return '<div class="it lk" onclick="adForm(\''+a.id+'\')"><span>'+esc(a.t)+'<div class="mu">'+(c?esc(c.n):'کانال حذف‌شده')+' · '+dfa(a.d)+'</div></span><span style="text-align:left">'+fa(a.a)+'<div><span class="bg '+(a.s==='فعال'||a.s==='تکمیل‌شده'?'ok':a.s==='لغوشده'?'bad':'')+'">'+esc(a.s)+'</span></div></span></div>'}
+function pAd(){var h='<h1>تبلیغات</h1>';if(!S.ch.length)return h+empty('🏷','برای ثبت تبلیغ ابتدا یک کانال ثبت کنید.','+ افزودن کانال','chForm()');
+h+='<div class="r" style="margin-bottom:12px"><button class="p" onclick="adForm()">+ ثبت تبلیغ</button><button class="s" onclick="go(\'fi\')">درآمد و مالی</button></div>';
+var a=S.ad.slice().sort(function(x,y){return x.d<y.d?1:-1});return h+'<div class="c"><h2>تاریخچه‌ی تبلیغات</h2>'+(a.length?a.map(adRow).join(''):'<span class="mu">هنوز تبلیغی ثبت نشده</span>')+'</div>'}
+function pFi(){var i=inc(),h='<div class="top"><button class="ib" onclick="go(\'ad\')">→</button><div class="t"><b>درآمد و امور مالی</b><span>تبلیغات لغوشده محاسبه نمی‌شود</span></div></div>';
+h+='<div class="g2"><div class="k hl"><span>مجموع درآمد (تومان)</span><b>'+fa(i.all)+'</b></div><div class="k"><span>درآمد امروز</span><b>'+fa(i.day)+'</b></div><div class="k"><span>درآمد این هفته</span><b>'+fa(i.wk)+'</b></div><div class="k"><span>درآمد این ماه</span><b>'+fa(i.mo)+'</b></div></div><div class="c"><div class="it" style="border:0;padding:0"><span>میانگین درآمد هر تبلیغ</span><b>'+fm(i.avg)+'</b></div></div>';
+var m={};S.ad.forEach(function(a){if(live(a)){var k=a.d.slice(0,7);m[k]=(m[k]||0)+a.a}});var ks=Object.keys(m).sort().slice(-6);
+h+='<div class="c"><h2>نمودار درآمد ماهانه</h2>'+bars(ks.map(function(k){return{l:new Date(k+'-15T12:00:00').toLocaleDateString('fa-IR',{year:'numeric',month:'short'}),y:m[k]}}))+'</div>';
+var a=S.ad.slice().sort(function(x,y){return x.d<y.d?1:-1});return h+'<div class="c"><h2>تراکنش‌ها</h2>'+(a.length?a.map(adRow).join(''):'<span class="mu">تراکنشی ثبت نشده</span>')+'</div>'}
+function pNt(){var h='<h1>اعلان‌ها</h1>';return h+(S.nt.length?'<div class="c">'+S.nt.map(function(n){return '<div class="it"><span>'+esc(n.t)+'</span><span class="mu">'+new Date(n.d).toLocaleDateString('fa-IR')+'</span></div>'}).join('')+'</div>':empty('🔔','اعلانی وجود ندارد.'))}
+function pSeOld(){var h='<h1>تنظیمات</h1>';
+h+='<div class="c"><h2>اطلاعات حساب</h2><label>نام</label><input id="sn" value="'+esc(S.u.name)+'"><button class="p" onclick="saveU()">ذخیره</button></div>';
+h+='<div class="c"><h2>حریم خصوصی</h2><div class="mu" style="line-height:2">همه‌ی اطلاعات فقط روی همین دستگاه ذخیره می‌شود و به هیچ سروری ارسال نمی‌شود. برای جابه‌جایی یا نگه‌داری، نسخه‌ی پشتیبان بگیرید.</div><button class="s" onclick="bk()" style="margin-top:10px">دریافت نسخه‌ی پشتیبان (کپی)</button></div>';
+h+='<div class="c"><button class="s" onclick="help()" style="margin-bottom:8px">راهنما</button><button class="s" onclick="out()" style="margin-bottom:8px">خروج از حساب</button><button class="d" onclick="wipe()">حذف همه‌ی اطلاعات</button></div>';return h}
+function saveU(){var n=$('sn').value.trim();if(n.length<2){toast('نام معتبر نیست',1);return}S.u.name=n;sv();toast('ذخیره شد ✅');R()}
+function out(){S.u=null;sv();R()}
+function wipe(){if(confirm('همه‌ی کانال‌ها، آمار و تبلیغات برای همیشه حذف شود؟')){S={u:null,ch:[],ad:[],nt:[]};sv();R()}}
+function bk(){var t=JSON.stringify(S);function ok(){toast('پشتیبان کپی شد ✅')}function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(x){}a.remove()}try{navigator.clipboard.writeText(t).then(ok,fb)}catch(x){fb()}}
+/* ---------- forms ---------- */
+function chForm(id){var c=id?CH(id):null,l=c?lastS(c):null;
+sheet('<h2>'+(c?'ویرایش کانال':'افزودن کانال')+'</h2><label>نام کانال</label><input id="fn" value="'+esc(c?c.n:'')+'"><label>آیدی یا لینک کانال</label><input id="fh" dir="ltr" style="text-align:right" placeholder="@mychannel" value="'+esc(c?c.h:'')+'">'+(c?'':'<label>تعداد فعلی مشترکین</label><input id="fm" type="tel" placeholder="مثلاً ۱۲۰۰">')+'<label>هدف رشد (تعداد مشترک)</label><input id="fg" type="tel" value="'+(c&&c.g?c.g:'')+'"><label>وضعیت</label><select id="fs"><option'+(c&&c.s==='متوقف'?'':' selected')+'>فعال</option><option'+(c&&c.s==='متوقف'?' selected':'')+'>متوقف</option></select><button class="p" onclick="saveCh(\''+(id||'')+'\')">ذخیره</button>')}
+function saveCh(id){var n=$('fn').value.trim(),h=nh($('fh').value),g=$('fg').value.trim()===''?0:num($('fg').value),m=$('fm')?num($('fm').value):NaN;
+if(n.length<2){toast('نام کانال را وارد کنید',1);return}if(!h){toast('آیدی یا لینک کانال را وارد کنید',1);return}if(isNaN(g)||g<0){toast('هدف معتبر نیست',1);return}
+if($('fm')&&$('fm').value.trim()!==''&&(isNaN(m)||m<0)){toast('تعداد مشترکین معتبر نیست',1);return}
+if(S.ch.some(function(x){return x.h===h&&x.id!==id})){toast('این کانال قبلاً ثبت شده',1);return}
+if(id){var c=CH(id);c.n=n;c.h=h;c.g=g;c.s=$('fs').value;nt('اطلاعات کانال «'+n+'» تغییر کرد.')}else{var c={id:uid(),n:n,h:h,g:g,s:$('fs').value,st:[]};if(!isNaN(m))c.st.push({d:today(),m:m,v:0});S.ch.push(c);nt('کانال «'+n+'» ثبت شد.')}
+sv();cs();toast('ذخیره شد ✅');R()}
+function delCh(id){var c=CH(id),k=S.ad.filter(function(a){return a.c===id}).length;if(!confirm('کانال «'+c.n+'» حذف شود؟'+(k?' '+fa(k)+' تبلیغ مربوط به آن هم حذف می‌شود.':''))) return;S.ch=S.ch.filter(function(x){return x.id!==id});S.ad=S.ad.filter(function(a){return a.c!==id});nt('کانال «'+c.n+'» حذف شد.');sv();pg='ch';R()}
+function stForm(id){if(!S.ch.length){toast('اول یک کانال ثبت کنید',1);return}
+sheet('<h2>ثبت آمار</h2><label>کانال</label><select id="sc2">'+S.ch.map(function(c){return '<option value="'+c.id+'"'+(c.id===id?' selected':'')+'>'+esc(c.n)+'</option>'}).join('')+'</select><label>تاریخ</label><input id="sd" type="date" value="'+today()+'" max="'+today()+'"><label>تعداد مشترکین</label><input id="sm" type="tel"><label>بازدید آن روز</label><input id="sv" type="tel" placeholder="۰"><button class="p" onclick="saveSt()">ثبت آمار</button>')}
+function saveSt(){var c=CH($('sc2').value),d=$('sd').value,m=num($('sm').value),v=$('sv').value.trim()===''?0:num($('sv').value);
+if(!d){toast('تاریخ را انتخاب کنید',1);return}if(isNaN(m)||m<0){toast('تعداد مشترکین معتبر نیست',1);return}if(isNaN(v)||v<0){toast('بازدید معتبر نیست',1);return}
+var old=c.st.filter(function(s){return s.d===d})[0];if(old){old.m=m;old.v=v}else c.st.push({d:d,m:m,v:v});
+var gg=gToday(c);if(d===today()&&gg)nt('گزارش رشد «'+c.n+'»: '+(gg>0?'+':'')+fa(gg)+' مشترک نسبت به ثبت قبل.');
+sv();cs();toast('آمار ثبت شد ✅');R()}
+function delSt(id,d){var c=CH(id);c.st=c.st.filter(function(s){return s.d!==d});sv();R()}
+function adForm(id){if(!S.ch.length){toast('اول یک کانال ثبت کنید',1);return}var a=id?S.ad.filter(function(x){return x.id===id})[0]:null;
+sheet('<h2>'+(a?'ویرایش تبلیغ':'ثبت تبلیغ')+'</h2><label>عنوان تبلیغ</label><input id="at" value="'+esc(a?a.t:'')+'"><label>کانال</label><select id="ac">'+S.ch.map(function(c){return '<option value="'+c.id+'"'+(a&&a.c===c.id?' selected':'')+'>'+esc(c.n)+'</option>'}).join('')+'</select><label>مبلغ (تومان)</label><input id="aa" type="tel" value="'+(a?a.a:'')+'"><label>تاریخ</label><input id="ad" type="date" value="'+(a?a.d:today())+'"><label>وضعیت</label><select id="as">'+ST.map(function(s){return '<option'+((a?a.s:'فعال')===s?' selected':'')+'>'+s+'</option>'}).join('')+'</select><button class="p" onclick="saveAd(\''+(id||'')+'\')">ذخیره</button>'+(a?'<button class="d" onclick="delAd(\''+id+'\')" style="margin-top:8px">حذف تبلیغ</button>':''))}
+function saveAd(id){var t=$('at').value.trim(),c=$('ac').value,a=num($('aa').value),d=$('ad').value,s=$('as').value;
+if(t.length<2){toast('عنوان تبلیغ را وارد کنید',1);return}if(isNaN(a)||a<=0){toast('مبلغ معتبر نیست',1);return}if(!d){toast('تاریخ را انتخاب کنید',1);return}
+if(S.ad.some(function(x){return x.id!==id&&x.t===t&&x.c===c&&x.d===d&&x.a===a})){toast('این تبلیغ قبلاً ثبت شده',1);return}
+if(id){var x=S.ad.filter(function(y){return y.id===id})[0];x.t=t;x.c=c;x.a=a;x.d=d;x.s=s}else{S.ad.push({id:uid(),t:t,c:c,a:a,d:d,s:s});nt('تبلیغ «'+t+'» به مبلغ '+fm(a)+' ثبت شد.')}
+sv();cs();toast('ذخیره شد ✅');R()}
+function delAd(id){if(!confirm('این تبلیغ حذف شود؟'))return;S.ad=S.ad.filter(function(x){return x.id!==id});sv();cs();R()}
+/* ---------- render ---------- */
+function R(){var m=$('main'),nv=$('nv'),sd=$('sdn');if(LK){lockUI(m,nv,sd);return}
+if(!S.u){m.innerHTML=welcome();nv.style.display='none';sd.style.display='none';return}
+nv.style.display='';sd.style.display='';
+var on=pg.indexOf('c:')===0?'ch':(pg==='fi'?'ad':(pg==='nt'?'home':pg));
+nv.innerHTML=NAV.map(function(n){return '<button class="'+(on===n[0]?'on':'')+'" onclick="go(\''+n[0]+'\')">'+svg(n[0])+n[1]+'</button>'}).join('');
+sd.innerHTML='<div class="brand"><div class="lg">'+svg('st',20).replace('<svg','<svg style="stroke:#fff"')+'</div>حساب‌یار</div>'+NAV.map(function(n){return '<button class="'+(on===n[0]?'on':'')+'" onclick="go(\''+n[0]+'\')">'+svg(n[0])+n[1]+'</button>'}).join('');
+var h;if(pg.indexOf('c:')===0)h=pDet(pg.slice(2));else h={home:pHome,ch:pCh,st:pSt,ad:pAd,fi:pFi,nt:pNt,se:pSe}[pg]();
+m.innerHTML=h;cnt()}
+try{if(window.Eitaa&&Eitaa.WebApp){Eitaa.WebApp.ready();Eitaa.WebApp.expand()}}catch(x){}
+LK=!!gs('pin',null);applyTheme();R();
+</script>
+</body>
+</html>
